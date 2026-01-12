@@ -69,40 +69,51 @@ public class CreateDepotPage extends TestBase {
 		gstIn.sendKeys("GSTOI29E928" + Keys.TAB);
 		gstIn.clear();
 
-		address.clear();
 		address.sendKeys("Address test" + Keys.TAB);
-		System.out.println("Entered Address: " + address.getAttribute("value"));
-
-		city.clear();
+		address.clear();
+		
 		city.sendKeys("Trichy" + Keys.TAB);
-		System.out.println("Entered City: " + city.getAttribute("value"));
-
-		state.clear();
+		city.clear();
+		
 		state.sendKeys("Tamilnadu" + Keys.TAB);
-		System.out.println("Entered State: " + state.getAttribute("value"));
-
+		state.clear();
+		
+		pinCode.sendKeys("895145" + Keys.TAB);
 		pinCode.clear();
-		pinCode.sendKeys("260668" + Keys.TAB);
-		System.out.println("Entered pincode: " + pinCode.getAttribute("value"));
-
+		
 		region.click();
 		selectNorth.click();
 
-		phno.clear();
 		phno.sendKeys("8064788698" + Keys.TAB);
-		System.out.println("Entered phNo: " + phno.getAttribute("value"));
-
-		depotName.sendKeys("Depot Port" + Keys.ENTER);
+		phno.clear();
+	
+		//
+		depotName.sendKeys("Depot Port 1" + Keys.ENTER);
 		System.out.println("Entered Depot Name: " + depotName.getAttribute("value"));
 
-		refId.sendKeys("2578" + Keys.TAB);
+		refId.sendKeys("2892" + Keys.TAB);
 		System.out.println("Entered Ref id: " + refId.getAttribute("value"));
 
-		depotShortCode.sendKeys("19" + Keys.TAB);
+		depotShortCode.sendKeys("126" + Keys.TAB);
 		System.out.println("Entered Dept short code :" + depotShortCode.getAttribute("value"));
 
-		gstIn.sendKeys("GSTOI29E928" + Keys.TAB);
-		System.out.println("Entered GST: " + gstIn.getAttribute("value"));
+		gstIn.sendKeys("GSTOI29E927" + Keys.TAB);
+		System.out.println("Entered GST : " + gstIn.getAttribute("value"));
+		
+		address.sendKeys("Address 56" + Keys.TAB);
+		System.out.println("Entered Address : " + address.getAttribute("value"));
+		
+		city.sendKeys("Trichy " + Keys.TAB);
+		System.out.println("Entered City : " + city.getAttribute("value"));
+		
+		state.sendKeys("Tamilnadu " + Keys.TAB);
+		System.out.println("Entered State: " + state.getAttribute("value"));
+		
+		pinCode.sendKeys("895140 " + Keys.TAB);
+		System.out.println("Entered pincode: " + pinCode.getAttribute("value"));
+		
+		phno.sendKeys("8064788698" + Keys.TAB);
+		System.out.println("Entered phNo: " + phno.getAttribute("value"));
 
 		createBtn.click();
 

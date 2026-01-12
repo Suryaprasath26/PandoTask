@@ -44,7 +44,7 @@ public class DataManagerPageTest extends TestBase{
 		@AfterTest
 		public void tearDown()
 		{
-			//driver.quit();
+			driver.quit();
 		}
 
 }
